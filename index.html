@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GitPlayground</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <main class="container">
         <p class="eyebrow">A tiny project for learning Git</p>
@@ -17,9 +19,17 @@
         <section class="card">
             <h2>Click counter</h2>
             <p class="counter" id="count">0</p>
+
             <div class="actions">
                 <button id="incrementBtn" type="button">Add one</button>
-                <button id="resetBtn" class="secondary" type="button">Reset</button>
+
+                <button id="decrementBtn" type="button">
+                    Subtract one
+                </button>
+
+                <button id="resetBtn" class="secondary" type="button">
+                    Reset
+                </button>
             </div>
         </section>
 
@@ -40,4 +50,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
